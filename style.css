@@ -1,0 +1,150 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color:#C3D3B7;
+    padding: 15px;
+    text-align:center;
+}
+.logo{
+    color:black;
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-right:10px;
+}
+.nav-links a {
+    color: black;
+    text-transform:uppercase;
+    text-decoration:none;
+    border: 1px solid black;
+    padding: 1px 5px;
+    border-radius:20px;
+    margin:0,4px;
+}
+.hero{
+    background-color:#F9C5CA;
+    padding: 80px 0px;
+    text-align: center;
+    color:white;
+}
+.hero-small{
+    font-style:italic;
+    font-size:20px;
+} 
+.hero-title{
+    font-size:64px;
+    text-transform: uppercase;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin :15px;
+}
+.hero-text{
+    font-style:italic;
+    margin-bottom:8px;
+}
+.btn{
+    background-color:black;
+    text-decoration: none;
+    color:white;
+    border: 2px solid white;
+    border-radius:20px;
+    padding:5px 2px;
+}
+.section{
+    text-align:center;
+    background-color:#FAF6F0;
+}
+.section-title{
+    margin: 50px 0px;
+    border-bottom:3px solid #C86D51;
+    width:120px;
+    margin: 30px auto;
+}
+.about-text{
+    font-family:cursive;
+    margin:20px;
+    width:600px;
+    margin:30px auto;
+}
+#menu{
+    background-color: #F9C5CA;
+    width:900px;
+    max-height:500px;
+    margin:0px auto;
+    overflow-y:auto;
+}
+.card{
+    height:250px;
+    width:250px;
+    margin:10px;
+    background-color:#FFF1E6;
+    display:inline-block;
+    padding-top:10px;
+    
+}
+.card-icon{
+    height:75px;
+    width:75px;
+    font-size:40px;
+    border:4px dotted #C86D51;
+    border-radius:100%;
+    margin:auto;
+    padding-top:10px;
+    background-color:#F9C5CA;  
+}
+.card-title{
+    margin:10px;
+}
+.card-text{
+    font-family:cursive;
+}
+.offer{
+    background-color:#C86D51;
+    text-align: center; 
+    border: 2px dotted black; 
+    length: 10 px; 
+}
+.offer-text{
+    font-size:20px;
+    padding:2px 0px;
+    margin:10px;
+}
+.reviews-box{
+    max-width:600px;
+    max-height:300px;
+    
+    margin:5px auto;
+    overflow-y:scroll;
+}
+.reviews-box .review{
+    font-size: 24px;
+    border-left: 4px solid #C86D51;
+    margin: 10px;
+    background-color:#C3D3B7;
+}
+.review{
+    font-family:cursive;
+    font-size:20px;
+}
+.info-box{
+    height: 200px;
+    width: 250px;
+    border: 1px solid red;
+    display:inline-block;
+    margin:15px ;
+    background-color:#F9C5CA;
+}
+.info-title{
+    margin:30px;
+   
+}
+.section-light{
+    background-color:#FFF1E6;
+}
+.footer{
+    background-color:#C3D3B7;
+    text-align:center;
+    padding:20px;
+}
